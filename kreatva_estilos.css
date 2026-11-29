@@ -915,90 +915,107 @@ footer p {
     .logo-presentacion img { animation: none; }
 }
 
-/* PRESENTACIÓN DEL EQUIPO */
-.equipo-kreatva {
-    padding: 80px 20px;
+/* ===== EQUIPO KREATVA ===== */
+
+.presentacion-equipo {
+    background-color: #f7f5ef;
+    padding: 70px 20px;
     text-align: center;
-    background: #f7f5ef;
 }
 
-.titulo-equipo {
-    margin-bottom: 50px;
+.equipo-encabezado {
+    max-width: 800px;
+    margin: 0 auto 45px;
 }
 
-.titulo-equipo h2 {
-    font-size: 2.5rem;
+.equipo-etiqueta {
+    display: inline-block;
+    color: #66856b;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.equipo-encabezado h2 {
+    font-size: 2rem;
+    color: #333;
     margin: 15px 0;
 }
 
-.titulo-equipo h2 span {
+.equipo-encabezado h2 span {
     color: #66856b;
 }
 
-.titulo-equipo p {
-    font-size: 1.1rem;
+.equipo-encabezado p {
     color: #666;
+    font-size: 1rem;
 }
 
-.contenedor-integrantes {
+.equipo-tarjetas {
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 40px;
+    align-items: stretch;
     flex-wrap: wrap;
+    gap: 30px;
 }
 
-.tarjeta-integrante {
-    background: white;
-    padding: 35px 25px;
+.equipo-persona {
+    box-sizing: border-box;
     width: 280px;
-    border-radius: 25px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease;
+    max-width: 100%;
+    padding: 30px 20px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.tarjeta-integrante:hover {
-    transform: translateY(-8px);
+.equipo-persona:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
 }
 
-.foto-integrante {
-    width: 170px;
-    height: 170px;
+.equipo-foto {
+    width: 160px;
+    height: 160px;
     margin: 0 auto 20px;
     border-radius: 50%;
     overflow: hidden;
-    border: 5px solid #dce6d8;
+    background-color: #e5e9df;
+    border: 4px solid #d5e1d2;
 }
 
-.foto-integrante img {
+.equipo-foto img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    display: block;
+    object-position: center;
 }
 
-.tarjeta-integrante h3 {
-    font-size: 1.3rem;
+.equipo-persona h3 {
+    margin: 10px 0 0;
+    font-size: 1.25rem;
     color: #3e5543;
-    margin-top: 10px;
 }
 
-/* ADAPTACIÓN A CELULARES */
-@media (max-width: 600px) {
-    .equipo-kreatva {
-        padding: 60px 15px;
+/* RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+    .presentacion-equipo {
+        padding: 50px 15px;
     }
 
-    .titulo-equipo h2 {
-        font-size: 2rem;
+    .equipo-encabezado h2 {
+        font-size: 1.7rem;
     }
 
-    .contenedor-integrantes {
-        gap: 25px;
+    .equipo-tarjetas {
+        gap: 20px;
     }
 
-    .tarjeta-integrante {
+    .equipo-persona {
         width: 100%;
-        max-width: 280px;
+        max-width: 300px;
     }
 }
